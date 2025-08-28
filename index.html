@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5f46b37cf02b31ed093032e520e2d3ce {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5f46b37cf02b31ed093032e520e2d3ce" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5f46b37cf02b31ed093032e520e2d3ce = L.map(
+                "map_5f46b37cf02b31ed093032e520e2d3ce",
+                {
+                    center: [48.2082, 16.3738],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0d82253f6ef210819aa7c732f196b0c8 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var marker_299ddc0c2fd4be40e650720e43a45425 = L.marker(
+                [48.1845, 16.3122],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_6e5f0893be70a5ca78e723130a0756ce = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_299ddc0c2fd4be40e650720e43a45425.setIcon(icon_6e5f0893be70a5ca78e723130a0756ce);
+        
+    
+        var popup_f88fe19610b2a3cb0aa88e07db370ba3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_440a35f35b5b19a28b732badc36a6271 = $(`<div id="html_440a35f35b5b19a28b732badc36a6271" style="width: 100.0%; height: 100.0%;"><b>Schönbrunni loss</b><br><a href='https://www.schoenbrunn.at' target='_blank'>https://www.schoenbrunn.at</a></div>`)[0];
+            popup_f88fe19610b2a3cb0aa88e07db370ba3.setContent(html_440a35f35b5b19a28b732badc36a6271);
+        
+
+        marker_299ddc0c2fd4be40e650720e43a45425.bindPopup(popup_f88fe19610b2a3cb0aa88e07db370ba3)
+        ;
+
+        
+    
+    
+            var marker_ae90cd04aa55ccc5764be2f22f42b91c = L.marker(
+                [48.2086, 16.3731],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_6c7e68da0c47f55fc6f1b234342030b0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_ae90cd04aa55ccc5764be2f22f42b91c.setIcon(icon_6c7e68da0c47f55fc6f1b234342030b0);
+        
+    
+        var popup_b0ca93337ee128e3585535db505fd473 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8788d1ede5551baadead38b10f7cf3c3 = $(`<div id="html_8788d1ede5551baadead38b10f7cf3c3" style="width: 100.0%; height: 100.0%;"><b>Stephansdom</b><br><a href='https://www.stephanskirche.at' target='_blank'>https://www.stephanskirche.at</a></div>`)[0];
+            popup_b0ca93337ee128e3585535db505fd473.setContent(html_8788d1ede5551baadead38b10f7cf3c3);
+        
+
+        marker_ae90cd04aa55ccc5764be2f22f42b91c.bindPopup(popup_b0ca93337ee128e3585535db505fd473)
+        ;
+
+        
+    
+    
+            var marker_db4fffd79daf5336f21a41725291f98b = L.marker(
+                [48.1978, 16.3506],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_11de41b2550747b59c0f22d73f171942 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_db4fffd79daf5336f21a41725291f98b.setIcon(icon_11de41b2550747b59c0f22d73f171942);
+        
+    
+        var popup_a5f0343392ede7a8f0a91b87d32a2a39 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9b7ac98c9053b9ab517d8c5189fe3dcc = $(`<div id="html_9b7ac98c9053b9ab517d8c5189fe3dcc" style="width: 100.0%; height: 100.0%;"><b>Haus des Meeres</b><br><a href='https://www.haus-des-meeres.at' target='_blank'>https://www.haus-des-meeres.at</a></div>`)[0];
+            popup_a5f0343392ede7a8f0a91b87d32a2a39.setContent(html_9b7ac98c9053b9ab517d8c5189fe3dcc);
+        
+
+        marker_db4fffd79daf5336f21a41725291f98b.bindPopup(popup_a5f0343392ede7a8f0a91b87d32a2a39)
+        ;
+
+        
+    
+    
+            var marker_85d2671366bb08d0ff3ef932a5b3ce68 = L.marker(
+                [48.2028, 16.3686],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_0f2e9122e5fee11836c25630bb9255e1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_85d2671366bb08d0ff3ef932a5b3ce68.setIcon(icon_0f2e9122e5fee11836c25630bb9255e1);
+        
+    
+        var popup_234d553ba651679e496f5a17e066b220 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_718700e1bae1d682d1cb097e29e09acc = $(`<div id="html_718700e1bae1d682d1cb097e29e09acc" style="width: 100.0%; height: 100.0%;"><b>Viini Riigiooper</b><br><a href='https://www.wiener-staatsoper.at' target='_blank'>https://www.wiener-staatsoper.at</a></div>`)[0];
+            popup_234d553ba651679e496f5a17e066b220.setContent(html_718700e1bae1d682d1cb097e29e09acc);
+        
+
+        marker_85d2671366bb08d0ff3ef932a5b3ce68.bindPopup(popup_234d553ba651679e496f5a17e066b220)
+        ;
+
+        
+    
+    
+            var marker_2743f06350fb10f39f905429f135fac0 = L.marker(
+                [48.2002, 16.3725],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_7d822fbc82246d157edaeaf41fa2f908 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2743f06350fb10f39f905429f135fac0.setIcon(icon_7d822fbc82246d157edaeaf41fa2f908);
+        
+    
+        var popup_66d840d1e6acbb3d274f8ff9bbda2ba1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c2fc1911b69749611140132125117165 = $(`<div id="html_c2fc1911b69749611140132125117165" style="width: 100.0%; height: 100.0%;"><b>Musikverein</b><br><a href='https://www.musikverein.at' target='_blank'>https://www.musikverein.at</a></div>`)[0];
+            popup_66d840d1e6acbb3d274f8ff9bbda2ba1.setContent(html_c2fc1911b69749611140132125117165);
+        
+
+        marker_2743f06350fb10f39f905429f135fac0.bindPopup(popup_66d840d1e6acbb3d274f8ff9bbda2ba1)
+        ;
+
+        
+    
+    
+            var marker_e0a1520651d688c359bcb30a65b40efb = L.marker(
+                [48.2038, 16.3616],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_828ba3b05ac556fa5f802cd70b9038d6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e0a1520651d688c359bcb30a65b40efb.setIcon(icon_828ba3b05ac556fa5f802cd70b9038d6);
+        
+    
+        var popup_507d667066b60817f403499c4b99fef8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3428b43daa8b295965d1b6aa984f46ec = $(`<div id="html_3428b43daa8b295965d1b6aa984f46ec" style="width: 100.0%; height: 100.0%;"><b>Kunstiajaloo muuseum</b><br><a href='https://www.khm.at' target='_blank'>https://www.khm.at</a></div>`)[0];
+            popup_507d667066b60817f403499c4b99fef8.setContent(html_3428b43daa8b295965d1b6aa984f46ec);
+        
+
+        marker_e0a1520651d688c359bcb30a65b40efb.bindPopup(popup_507d667066b60817f403499c4b99fef8)
+        ;
+
+        
+    
+    
+            var marker_9b1573ce85852d685c4b5be6ccd43081 = L.marker(
+                [48.1904, 16.3098],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_980c15beaef5c36cadde5b260594f072 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_9b1573ce85852d685c4b5be6ccd43081.setIcon(icon_980c15beaef5c36cadde5b260594f072);
+        
+    
+        var popup_72ee5dfcfdd937518d5037129155e2a6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_980a4237571366db7ffe0a33ebd0af82 = $(`<div id="html_980a4237571366db7ffe0a33ebd0af82" style="width: 100.0%; height: 100.0%;"><b>Technisches Museum Wien</b><br><a href='https://www.technischesmuseum.at' target='_blank'>https://www.technischesmuseum.at</a></div>`)[0];
+            popup_72ee5dfcfdd937518d5037129155e2a6.setContent(html_980a4237571366db7ffe0a33ebd0af82);
+        
+
+        marker_9b1573ce85852d685c4b5be6ccd43081.bindPopup(popup_72ee5dfcfdd937518d5037129155e2a6)
+        ;
+
+        
+    
+    
+            var marker_78be5ff9d91e61ba9eb4a142141873f0 = L.marker(
+                [48.2125, 16.3948],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_14853189cbfcf45e61a7ef419ed428d6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_78be5ff9d91e61ba9eb4a142141873f0.setIcon(icon_14853189cbfcf45e61a7ef419ed428d6);
+        
+    
+        var popup_79055c283d4ab4781e77602ccff6c389 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_87da13f02d4580d9286dad2284f9e828 = $(`<div id="html_87da13f02d4580d9286dad2284f9e828" style="width: 100.0%; height: 100.0%;"><b>Hundertwasseri maja</b><br><a href='https://www.kunsthauswien.com' target='_blank'>https://www.kunsthauswien.com</a></div>`)[0];
+            popup_79055c283d4ab4781e77602ccff6c389.setContent(html_87da13f02d4580d9286dad2284f9e828);
+        
+
+        marker_78be5ff9d91e61ba9eb4a142141873f0.bindPopup(popup_79055c283d4ab4781e77602ccff6c389)
+        ;
+
+        
+    
+    
+            var marker_5ed5683cb34332fe788868f7c4b609be = L.marker(
+                [48.2026, 16.3693],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_becd4f6338456fa210933488c0305c17 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_5ed5683cb34332fe788868f7c4b609be.setIcon(icon_becd4f6338456fa210933488c0305c17);
+        
+    
+        var popup_5a8920c3c8d22901d35d99df35f7c936 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1dcfcf24158f9bfee98bfbe0f8761bde = $(`<div id="html_1dcfcf24158f9bfee98bfbe0f8761bde" style="width: 100.0%; height: 100.0%;"><b>Café Sacher</b><br><a href='https://www.sacher.com/en/original-sacher-cafe-vienna' target='_blank'>https://www.sacher.com/en/original-sacher-cafe-vienna</a></div>`)[0];
+            popup_5a8920c3c8d22901d35d99df35f7c936.setContent(html_1dcfcf24158f9bfee98bfbe0f8761bde);
+        
+
+        marker_5ed5683cb34332fe788868f7c4b609be.bindPopup(popup_5a8920c3c8d22901d35d99df35f7c936)
+        ;
+
+        
+    
+    
+            var marker_c0ae3a5f73524b051391d7948cfa1a1a = L.marker(
+                [48.21, 16.3657],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_06398f5b6f5b288e68d2f0203babb4ee = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_c0ae3a5f73524b051391d7948cfa1a1a.setIcon(icon_06398f5b6f5b288e68d2f0203babb4ee);
+        
+    
+        var popup_20637755d391186e19c25f8b732b376e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_94380c20d3fb2c39abe0e7794debf3df = $(`<div id="html_94380c20d3fb2c39abe0e7794debf3df" style="width: 100.0%; height: 100.0%;"><b>Café Central</b><br><a href='https://www.cafecentral.wien' target='_blank'>https://www.cafecentral.wien</a></div>`)[0];
+            popup_20637755d391186e19c25f8b732b376e.setContent(html_94380c20d3fb2c39abe0e7794debf3df);
+        
+
+        marker_c0ae3a5f73524b051391d7948cfa1a1a.bindPopup(popup_20637755d391186e19c25f8b732b376e)
+        ;
+
+        
+    
+    
+            var marker_507ff4d8ef891151f4ac3209d6140bbb = L.marker(
+                [48.2066, 16.3656],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_259c96f308f56cf12f7f06720b5231b7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_507ff4d8ef891151f4ac3209d6140bbb.setIcon(icon_259c96f308f56cf12f7f06720b5231b7);
+        
+    
+        var popup_401defb38b0e0333f121d5f7eb5dd70b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d6eca3a5fe5ba8df3d1372c3532e4b5c = $(`<div id="html_d6eca3a5fe5ba8df3d1372c3532e4b5c" style="width: 100.0%; height: 100.0%;"><b>Hofburgi palee</b><br><a href='https://www.hofburg-wien.at' target='_blank'>https://www.hofburg-wien.at</a></div>`)[0];
+            popup_401defb38b0e0333f121d5f7eb5dd70b.setContent(html_d6eca3a5fe5ba8df3d1372c3532e4b5c);
+        
+
+        marker_507ff4d8ef891151f4ac3209d6140bbb.bindPopup(popup_401defb38b0e0333f121d5f7eb5dd70b)
+        ;
+
+        
+    
+    
+            var marker_14f75638844e3852cfdb8b32c754db3b = L.marker(
+                [48.1913, 16.3806],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_50ee2e0c6454920c2921ba91a7970b3a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_14f75638844e3852cfdb8b32c754db3b.setIcon(icon_50ee2e0c6454920c2921ba91a7970b3a);
+        
+    
+        var popup_a90fad8579583e487fa828edaf05c431 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8edf9c7dd10624a551f47eea5999cd0a = $(`<div id="html_8edf9c7dd10624a551f47eea5999cd0a" style="width: 100.0%; height: 100.0%;"><b>Belvedere loss</b><br><a href='https://www.belvedere.at' target='_blank'>https://www.belvedere.at</a></div>`)[0];
+            popup_a90fad8579583e487fa828edaf05c431.setContent(html_8edf9c7dd10624a551f47eea5999cd0a);
+        
+
+        marker_14f75638844e3852cfdb8b32c754db3b.bindPopup(popup_a90fad8579583e487fa828edaf05c431)
+        ;
+
+        
+    
+    
+            var marker_b66b1bd3daf136914f8d34bada67e8f9 = L.marker(
+                [48.1981, 16.3716],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_78d24466409deb8b6ccb565aeb9f05bc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b66b1bd3daf136914f8d34bada67e8f9.setIcon(icon_78d24466409deb8b6ccb565aeb9f05bc);
+        
+    
+        var popup_3e49b641ebf1c9a013f90ced87492722 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8de8a3aa3cb7141ba18a7d6d694511c8 = $(`<div id="html_8de8a3aa3cb7141ba18a7d6d694511c8" style="width: 100.0%; height: 100.0%;"><b>Karlskirche</b><br><a href='https://www.karlskirche.at' target='_blank'>https://www.karlskirche.at</a></div>`)[0];
+            popup_3e49b641ebf1c9a013f90ced87492722.setContent(html_8de8a3aa3cb7141ba18a7d6d694511c8);
+        
+
+        marker_b66b1bd3daf136914f8d34bada67e8f9.bindPopup(popup_3e49b641ebf1c9a013f90ced87492722)
+        ;
+
+        
+    
+    
+            var marker_eac67c2660df15364a55d5858d7628cc = L.marker(
+                [48.2094, 16.3717],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_9c1da440da57d9cd64830913bf8f4189 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_eac67c2660df15364a55d5858d7628cc.setIcon(icon_9c1da440da57d9cd64830913bf8f4189);
+        
+    
+        var popup_418c0e6e717b5f17553be215408895cb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ffc8ff40ff7fc82a53abe622979b6aa3 = $(`<div id="html_ffc8ff40ff7fc82a53abe622979b6aa3" style="width: 100.0%; height: 100.0%;"><b>Peterskirche</b><br><a href='https://www.peterskirche.at' target='_blank'>https://www.peterskirche.at</a></div>`)[0];
+            popup_418c0e6e717b5f17553be215408895cb.setContent(html_ffc8ff40ff7fc82a53abe622979b6aa3);
+        
+
+        marker_eac67c2660df15364a55d5858d7628cc.bindPopup(popup_418c0e6e717b5f17553be215408895cb)
+        ;
+
+        
+    
+    
+            var marker_c82ebd799e0fe6123baa357dd91fd807 = L.marker(
+                [48.2103, 16.371],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_914106c0e03bda46dd4288190e961d86 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_c82ebd799e0fe6123baa357dd91fd807.setIcon(icon_914106c0e03bda46dd4288190e961d86);
+        
+    
+        var popup_f5ab73155833c2aa6c1f8b3b2085e7a6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e2cfadc1096ab7608449e575845a4470 = $(`<div id="html_e2cfadc1096ab7608449e575845a4470" style="width: 100.0%; height: 100.0%;"><b>Time Travel Vienna</b><br><a href='https://www.timetravel-vienna.at' target='_blank'>https://www.timetravel-vienna.at</a></div>`)[0];
+            popup_f5ab73155833c2aa6c1f8b3b2085e7a6.setContent(html_e2cfadc1096ab7608449e575845a4470);
+        
+
+        marker_c82ebd799e0fe6123baa357dd91fd807.bindPopup(popup_f5ab73155833c2aa6c1f8b3b2085e7a6)
+        ;
+
+        
+    
+    
+            var marker_cf047cde121722f1816528b4aa120d7f = L.marker(
+                [48.2023, 16.3729],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_4e419578eb48b9eab87002f4d03507a1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_cf047cde121722f1816528b4aa120d7f.setIcon(icon_4e419578eb48b9eab87002f4d03507a1);
+        
+    
+        var popup_7d47e9cc1b3a359f9f373c5d62f8d596 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8afebd733a2de5bc67c74aac5db0c5cc = $(`<div id="html_8afebd733a2de5bc67c74aac5db0c5cc" style="width: 100.0%; height: 100.0%;"><b>Haus der Musik</b><br><a href='https://www.hausdermusik.com' target='_blank'>https://www.hausdermusik.com</a></div>`)[0];
+            popup_7d47e9cc1b3a359f9f373c5d62f8d596.setContent(html_8afebd733a2de5bc67c74aac5db0c5cc);
+        
+
+        marker_cf047cde121722f1816528b4aa120d7f.bindPopup(popup_7d47e9cc1b3a359f9f373c5d62f8d596)
+        ;
+
+        
+    
+    
+            var marker_2b417cc8c9f28e4f2d4f1ba5fa1ea511 = L.marker(
+                [48.2035, 16.36],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_8dc35479969984871039197db91cd0ab = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2b417cc8c9f28e4f2d4f1ba5fa1ea511.setIcon(icon_8dc35479969984871039197db91cd0ab);
+        
+    
+        var popup_6c42188cb4edbf7dcc07ce2bda0760b1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0995ee63fc8adb56db01fcc3f51e4a77 = $(`<div id="html_0995ee63fc8adb56db01fcc3f51e4a77" style="width: 100.0%; height: 100.0%;"><b>Loodusmuuseum</b><br><a href='https://www.nhm-wien.ac.at' target='_blank'>https://www.nhm-wien.ac.at</a></div>`)[0];
+            popup_6c42188cb4edbf7dcc07ce2bda0760b1.setContent(html_0995ee63fc8adb56db01fcc3f51e4a77);
+        
+
+        marker_2b417cc8c9f28e4f2d4f1ba5fa1ea511.bindPopup(popup_6c42188cb4edbf7dcc07ce2bda0760b1)
+        ;
+
+        
+    
+    
+            var marker_add25b98077371a3cec10bb7ca3fb558 = L.marker(
+                [48.2089, 16.3685],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_23c2f090fea91cf1754bc90ae779b86d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_add25b98077371a3cec10bb7ca3fb558.setIcon(icon_23c2f090fea91cf1754bc90ae779b86d);
+        
+    
+        var popup_1cb1d34451b21a86d3bfbdb3a139ed30 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9977b4ba41aa5eebe9ada3040a6dac03 = $(`<div id="html_9977b4ba41aa5eebe9ada3040a6dac03" style="width: 100.0%; height: 100.0%;"><b>Demel</b><br><a href='https://www.demel.com' target='_blank'>https://www.demel.com</a></div>`)[0];
+            popup_1cb1d34451b21a86d3bfbdb3a139ed30.setContent(html_9977b4ba41aa5eebe9ada3040a6dac03);
+        
+
+        marker_add25b98077371a3cec10bb7ca3fb558.bindPopup(popup_1cb1d34451b21a86d3bfbdb3a139ed30)
+        ;
+
+        
+    
+    
+            var marker_d118667c0014dd9ce3058b29c5fa9c6c = L.marker(
+                [48.1971, 16.3556],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_7d451e217f6396a3e20692e2510ca19a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_d118667c0014dd9ce3058b29c5fa9c6c.setIcon(icon_7d451e217f6396a3e20692e2510ca19a);
+        
+    
+        var popup_dae9f7bf7d36ecc9f5d81cf7d2e00e6a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_40ef54f9e8992aa3966fd26d210369a4 = $(`<div id="html_40ef54f9e8992aa3966fd26d210369a4" style="width: 100.0%; height: 100.0%;"><b>Café Sperl</b><br><a href='https://www.cafesperl.at' target='_blank'>https://www.cafesperl.at</a></div>`)[0];
+            popup_dae9f7bf7d36ecc9f5d81cf7d2e00e6a.setContent(html_40ef54f9e8992aa3966fd26d210369a4);
+        
+
+        marker_d118667c0014dd9ce3058b29c5fa9c6c.bindPopup(popup_dae9f7bf7d36ecc9f5d81cf7d2e00e6a)
+        ;
+
+        
+    
+    
+            var marker_8eea031e4b4553a30b095218284a01af = L.marker(
+                [48.209, 16.3702],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_dede64cdb723e652537ddb15adea2c0c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8eea031e4b4553a30b095218284a01af.setIcon(icon_dede64cdb723e652537ddb15adea2c0c);
+        
+    
+        var popup_9da1a93c150895ea54ec84202caf1d91 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_252d8838be07df3b5a5bde0a2e081bbc = $(`<div id="html_252d8838be07df3b5a5bde0a2e081bbc" style="width: 100.0%; height: 100.0%;"><b>Café Hawelka</b><br><a href='https://www.hawelka.at' target='_blank'>https://www.hawelka.at</a></div>`)[0];
+            popup_9da1a93c150895ea54ec84202caf1d91.setContent(html_252d8838be07df3b5a5bde0a2e081bbc);
+        
+
+        marker_8eea031e4b4553a30b095218284a01af.bindPopup(popup_9da1a93c150895ea54ec84202caf1d91)
+        ;
+
+        
+    
+    
+            var marker_c94c231e06eb735d70cc37183e29b830 = L.marker(
+                [48.216, 16.387],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_ebef502f1a8086756fcadc24a8dcb8ce = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_c94c231e06eb735d70cc37183e29b830.setIcon(icon_ebef502f1a8086756fcadc24a8dcb8ce);
+        
+    
+        var popup_73f8ff6214a1bb895358efb017116de1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a319b0cd3fceed6f346235fd45a52a18 = $(`<div id="html_a319b0cd3fceed6f346235fd45a52a18" style="width: 100.0%; height: 100.0%;"><b>Donaukanal</b><br><a href='https://www.wien.info/en/sightseeing/green-vienna/parks/danube-canal' target='_blank'>https://www.wien.info/en/sightseeing/green-vienna/parks/danube-canal</a></div>`)[0];
+            popup_73f8ff6214a1bb895358efb017116de1.setContent(html_a319b0cd3fceed6f346235fd45a52a18);
+        
+
+        marker_c94c231e06eb735d70cc37183e29b830.bindPopup(popup_73f8ff6214a1bb895358efb017116de1)
+        ;
+
+        
+    
+    
+            var marker_718fc515f5c2b025b665a4dae03b9713 = L.marker(
+                [48.2167, 16.4],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_b6bd360437bb76c75498e9727c2fa2da = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_718fc515f5c2b025b665a4dae03b9713.setIcon(icon_b6bd360437bb76c75498e9727c2fa2da);
+        
+    
+        var popup_9d5e81fbf4f2bb250e1caeed0a47615e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1c59555a9b869c5ce45d4a067d5eea9e = $(`<div id="html_1c59555a9b869c5ce45d4a067d5eea9e" style="width: 100.0%; height: 100.0%;"><b>Prater</b><br><a href='https://www.praterwien.com' target='_blank'>https://www.praterwien.com</a></div>`)[0];
+            popup_9d5e81fbf4f2bb250e1caeed0a47615e.setContent(html_1c59555a9b869c5ce45d4a067d5eea9e);
+        
+
+        marker_718fc515f5c2b025b665a4dae03b9713.bindPopup(popup_9d5e81fbf4f2bb250e1caeed0a47615e)
+        ;
+
+        
+    
+    
+            var marker_9f0eae2f2a0e295b679265aa74ddc94a = L.marker(
+                [48.2043, 16.377],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_5b39634e39c77278a73d2be50a0789fd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_9f0eae2f2a0e295b679265aa74ddc94a.setIcon(icon_5b39634e39c77278a73d2be50a0789fd);
+        
+    
+        var popup_0ede04f69ba1ba7e88040fb21e86a84e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d94c886ab49963d2874edd39972214c9 = $(`<div id="html_d94c886ab49963d2874edd39972214c9" style="width: 100.0%; height: 100.0%;"><b>Stadtpark</b><br><a href='https://www.wien.info/en/sightseeing/green-vienna/parks/stadtpark' target='_blank'>https://www.wien.info/en/sightseeing/green-vienna/parks/stadtpark</a></div>`)[0];
+            popup_0ede04f69ba1ba7e88040fb21e86a84e.setContent(html_d94c886ab49963d2874edd39972214c9);
+        
+
+        marker_9f0eae2f2a0e295b679265aa74ddc94a.bindPopup(popup_0ede04f69ba1ba7e88040fb21e86a84e)
+        ;
+
+        
+    
+    
+            var marker_08f25f3ead3b64b4d10cc29cf4d0b738 = L.marker(
+                [48.2031, 16.3655],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_a81c033431cf1a6ee7a445cee07bdff0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_08f25f3ead3b64b4d10cc29cf4d0b738.setIcon(icon_a81c033431cf1a6ee7a445cee07bdff0);
+        
+    
+        var popup_00581da14e718bd68de93f07cf3ce727 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5117785982aad3ba306d3e2bcc852d16 = $(`<div id="html_5117785982aad3ba306d3e2bcc852d16" style="width: 100.0%; height: 100.0%;"><b>Burggarten</b><br><a href='https://www.wien.info/en/sightseeing/green-vienna/parks/burggarten' target='_blank'>https://www.wien.info/en/sightseeing/green-vienna/parks/burggarten</a></div>`)[0];
+            popup_00581da14e718bd68de93f07cf3ce727.setContent(html_5117785982aad3ba306d3e2bcc852d16);
+        
+
+        marker_08f25f3ead3b64b4d10cc29cf4d0b738.bindPopup(popup_00581da14e718bd68de93f07cf3ce727)
+        ;
+
+        
+    
+    
+            var marker_e6067367bf24fd346cf6072a17f1bfe6 = L.marker(
+                [48.2074, 16.3605],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_181e8d796fd395e6d0abc9a12e6c93da = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e6067367bf24fd346cf6072a17f1bfe6.setIcon(icon_181e8d796fd395e6d0abc9a12e6c93da);
+        
+    
+        var popup_430d0efdfba116dc9e57709054a82d68 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f73540adb5a62ac14322f048eea0a0eb = $(`<div id="html_f73540adb5a62ac14322f048eea0a0eb" style="width: 100.0%; height: 100.0%;"><b>Volksgarten</b><br><a href='https://www.wien.info/en/sightseeing/green-vienna/parks/volksgarten' target='_blank'>https://www.wien.info/en/sightseeing/green-vienna/parks/volksgarten</a></div>`)[0];
+            popup_430d0efdfba116dc9e57709054a82d68.setContent(html_f73540adb5a62ac14322f048eea0a0eb);
+        
+
+        marker_e6067367bf24fd346cf6072a17f1bfe6.bindPopup(popup_430d0efdfba116dc9e57709054a82d68)
+        ;
+
+        
+    
+    
+            var marker_a1b2dba1718c9cf5c458fd53c075a595 = L.marker(
+                [48.207, 16.369],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_c69a0bf1bac9c264fd1c36c7f15535f7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_a1b2dba1718c9cf5c458fd53c075a595.setIcon(icon_c69a0bf1bac9c264fd1c36c7f15535f7);
+        
+    
+        var popup_3e4337f31bdb167a7733a36e4c78a688 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fc2e236a989221b0e4a9867e7d54397f = $(`<div id="html_fc2e236a989221b0e4a9867e7d54397f" style="width: 100.0%; height: 100.0%;"><b>Ringstraße</b><br><a href='https://www.wien.info/en/sightseeing/sights/ringstrasse' target='_blank'>https://www.wien.info/en/sightseeing/sights/ringstrasse</a></div>`)[0];
+            popup_3e4337f31bdb167a7733a36e4c78a688.setContent(html_fc2e236a989221b0e4a9867e7d54397f);
+        
+
+        marker_a1b2dba1718c9cf5c458fd53c075a595.bindPopup(popup_3e4337f31bdb167a7733a36e4c78a688)
+        ;
+
+        
+    
+    
+            var marker_120366841a484f1482cfead593202ad1 = L.marker(
+                [48.2169, 16.3996],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_abec3985a5dd0f68f99f53bdad219ed5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_120366841a484f1482cfead593202ad1.setIcon(icon_abec3985a5dd0f68f99f53bdad219ed5);
+        
+    
+        var popup_dd400dfc45461782d5abb6bf44498c3b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d32972e4b56cf1ff9e90aa979be99d16 = $(`<div id="html_d32972e4b56cf1ff9e90aa979be99d16" style="width: 100.0%; height: 100.0%;"><b>Madame Tussauds</b><br><a href='https://www.madametussauds.com/wien' target='_blank'>https://www.madametussauds.com/wien</a></div>`)[0];
+            popup_dd400dfc45461782d5abb6bf44498c3b.setContent(html_d32972e4b56cf1ff9e90aa979be99d16);
+        
+
+        marker_120366841a484f1482cfead593202ad1.bindPopup(popup_dd400dfc45461782d5abb6bf44498c3b)
+        ;
+
+        
+    
+    
+            var marker_8642d0ec2535547495bd312e1eb159f5 = L.marker(
+                [48.20703, 16.37079],
+                {}
+            ).addTo(map_5f46b37cf02b31ed093032e520e2d3ce);
+        
+    
+            var icon_93ae7fc2e708170725eb34215c5cdc10 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "red", "prefix": "fa"}
+            );
+            marker_8642d0ec2535547495bd312e1eb159f5.setIcon(icon_93ae7fc2e708170725eb34215c5cdc10);
+        
+    
+        var popup_5edfaf1db95f6175a3750263521be18c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2f345cdf1a5da9360aae0314097b1833 = $(`<div id="html_2f345cdf1a5da9360aae0314097b1833" style="width: 100.0%; height: 100.0%;"><b>Pension Neuer Markt</b><br><a href='https://www.pensionneuemarkt.at' target='_blank'>https://www.pensionneuemarkt.at</a></div>`)[0];
+            popup_5edfaf1db95f6175a3750263521be18c.setContent(html_2f345cdf1a5da9360aae0314097b1833);
+        
+
+        marker_8642d0ec2535547495bd312e1eb159f5.bindPopup(popup_5edfaf1db95f6175a3750263521be18c)
+        ;
+
+        
+    
+</script>
+</html>
